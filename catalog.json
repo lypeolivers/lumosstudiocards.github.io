@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T16:37:13.591Z",
+  "generated_at": "2026-12-01T15:49:29.804Z",
   "config": {
     "whatsapp_phone": "5583993602323",
     "off_catalog_price": 45,
@@ -19,6 +19,7 @@
       "equipment": 25,
       "action": 25,
       "legend": 40,
+      "champion_unit": 40,
       "riftbound_token": 25
     }
   },
@@ -128,6 +129,19 @@
       "units_sold": 0
     },
     {
+      "print_model_id": 437,
+      "model_name": "#02",
+      "image_url": "media/c37d239d-2bc6-4b97-97b1-bafd33a9b168-0bb0b700cbbf.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 5,
+      "card_name": "Bonney",
+      "card_edition": "EB04",
+      "tcg": "one_piece",
+      "card_type": "leader",
+      "units_sold": 1
+    },
+    {
       "print_model_id": 63,
       "model_name": "#02",
       "image_url": "media/27242948-bd88-46aa-84a8-cfa38441d040-cea33400f579.jpg",
@@ -151,7 +165,7 @@
       "card_edition": "OP09",
       "tcg": "one_piece",
       "card_type": "leader",
-      "units_sold": 1
+      "units_sold": 2
     },
     {
       "print_model_id": 23,
@@ -453,19 +467,6 @@
       "units_sold": 3
     },
     {
-      "print_model_id": 326,
-      "model_name": "#02",
-      "image_url": "media/be2123fa-fdde-4417-8adc-2806e7cdb8df-d419e7199044.jpg",
-      "photo_urls": [],
-      "on_hand": 0,
-      "card_id": 137,
-      "card_name": "Enel",
-      "card_edition": "OP05",
-      "tcg": "one_piece",
-      "card_type": "leader",
-      "units_sold": 1
-    },
-    {
       "print_model_id": 359,
       "model_name": "#02",
       "image_url": "media/d4de4442-56ac-4b51-8796-ca40f073a365-96fbc58bbefc.jpg",
@@ -477,6 +478,19 @@
       "tcg": "one_piece",
       "card_type": "leader",
       "units_sold": 0
+    },
+    {
+      "print_model_id": 326,
+      "model_name": "#02",
+      "image_url": "media/be2123fa-fdde-4417-8adc-2806e7cdb8df-d419e7199044.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 137,
+      "card_name": "Enel",
+      "card_edition": "OP05",
+      "tcg": "one_piece",
+      "card_type": "leader",
+      "units_sold": 1
     },
     {
       "print_model_id": 48,
@@ -1129,71 +1143,6 @@
       "units_sold": 1
     },
     {
-      "print_model_id": 178,
-      "model_name": "#01",
-      "image_url": "media/39522531-82ce-488b-989f-b565736c9211-719e9e754f24.jpg",
-      "photo_urls": [],
-      "on_hand": 0,
-      "card_id": 73,
-      "card_name": "Monkey.D.Luffy",
-      "card_edition": "OP17",
-      "tcg": "one_piece",
-      "card_type": "leader",
-      "units_sold": 1
-    },
-    {
-      "print_model_id": 64,
-      "model_name": "#01",
-      "image_url": "media/be9990c6-5359-4727-80b2-b263a6901a8e-8cbd4b6594ce.jpg",
-      "photo_urls": [],
-      "on_hand": 0,
-      "card_id": 44,
-      "card_name": "Monkey.D.Luffy",
-      "card_edition": "OP16",
-      "tcg": "one_piece",
-      "card_type": "leader",
-      "units_sold": 0
-    },
-    {
-      "print_model_id": 84,
-      "model_name": "#01",
-      "image_url": "media/a5c8f4bb-45f2-41cc-91f8-7eac962bc1b4-517340b2b625.jpg",
-      "photo_urls": [],
-      "on_hand": 0,
-      "card_id": 45,
-      "card_name": "Monkey.D.Luffy",
-      "card_edition": "ST10",
-      "tcg": "one_piece",
-      "card_type": "leader",
-      "units_sold": 1
-    },
-    {
-      "print_model_id": 366,
-      "model_name": "#01",
-      "image_url": "media/d06e98c3-fa1f-432f-bf0e-a7028c59a710-1314133523ff.jpg",
-      "photo_urls": [],
-      "on_hand": 0,
-      "card_id": 50,
-      "card_name": "Monkey.D.Luffy",
-      "card_edition": "OP09",
-      "tcg": "one_piece",
-      "card_type": "leader",
-      "units_sold": 1
-    },
-    {
-      "print_model_id": 201,
-      "model_name": "#01",
-      "image_url": "media/a7a86688-23e3-45d0-bebd-3214c68be088-cd29a74deb29.jpg",
-      "photo_urls": [],
-      "on_hand": 0,
-      "card_id": 59,
-      "card_name": "Monkey.D.Luffy",
-      "card_edition": "OP13",
-      "tcg": "one_piece",
-      "card_type": "leader",
-      "units_sold": 1
-    },
-    {
       "print_model_id": 164,
       "model_name": "#01",
       "image_url": "media/73c9cc38-59ca-4eca-8485-7382f866150d-d1af130df98a.jpg",
@@ -1207,14 +1156,14 @@
       "units_sold": 2
     },
     {
-      "print_model_id": 238,
+      "print_model_id": 178,
       "model_name": "#01",
-      "image_url": "media/f272b681-685e-4884-9790-4626e1c4b979-53b3bb40da30.jpg",
+      "image_url": "media/39522531-82ce-488b-989f-b565736c9211-719e9e754f24.jpg",
       "photo_urls": [],
       "on_hand": 0,
-      "card_id": 96,
+      "card_id": 73,
       "card_name": "Monkey.D.Luffy",
-      "card_edition": "EB02",
+      "card_edition": "OP17",
       "tcg": "one_piece",
       "card_type": "leader",
       "units_sold": 1
@@ -1233,17 +1182,17 @@
       "units_sold": 1
     },
     {
-      "print_model_id": 370,
+      "print_model_id": 64,
       "model_name": "#01",
-      "image_url": "media/a98c4d65-02cc-4152-88f9-5c360e1d30e2-3a2ac8e6ff47.jpg",
+      "image_url": "media/be9990c6-5359-4727-80b2-b263a6901a8e-8cbd4b6594ce.jpg",
       "photo_urls": [],
       "on_hand": 0,
-      "card_id": 145,
+      "card_id": 44,
       "card_name": "Monkey.D.Luffy",
-      "card_edition": "OP18",
+      "card_edition": "OP16",
       "tcg": "one_piece",
       "card_type": "leader",
-      "units_sold": 1
+      "units_sold": 0
     },
     {
       "print_model_id": 365,
@@ -1259,17 +1208,69 @@
       "units_sold": 0
     },
     {
-      "print_model_id": 210,
-      "model_name": "#02",
-      "image_url": "media/f92a731b-d1b0-415f-bd26-d2b5b763c9df-7112dc1211da.jpg",
+      "print_model_id": 201,
+      "model_name": "#01",
+      "image_url": "media/a7a86688-23e3-45d0-bebd-3214c68be088-cd29a74deb29.jpg",
       "photo_urls": [],
       "on_hand": 0,
-      "card_id": 73,
+      "card_id": 59,
       "card_name": "Monkey.D.Luffy",
-      "card_edition": "OP17",
+      "card_edition": "OP13",
       "tcg": "one_piece",
       "card_type": "leader",
-      "units_sold": 6
+      "units_sold": 1
+    },
+    {
+      "print_model_id": 366,
+      "model_name": "#01",
+      "image_url": "media/d06e98c3-fa1f-432f-bf0e-a7028c59a710-1314133523ff.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 50,
+      "card_name": "Monkey.D.Luffy",
+      "card_edition": "OP09",
+      "tcg": "one_piece",
+      "card_type": "leader",
+      "units_sold": 1
+    },
+    {
+      "print_model_id": 84,
+      "model_name": "#01",
+      "image_url": "media/a5c8f4bb-45f2-41cc-91f8-7eac962bc1b4-517340b2b625.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 45,
+      "card_name": "Monkey.D.Luffy",
+      "card_edition": "ST10",
+      "tcg": "one_piece",
+      "card_type": "leader",
+      "units_sold": 1
+    },
+    {
+      "print_model_id": 238,
+      "model_name": "#01",
+      "image_url": "media/f272b681-685e-4884-9790-4626e1c4b979-53b3bb40da30.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 96,
+      "card_name": "Monkey.D.Luffy",
+      "card_edition": "EB02",
+      "tcg": "one_piece",
+      "card_type": "leader",
+      "units_sold": 1
+    },
+    {
+      "print_model_id": 370,
+      "model_name": "#01",
+      "image_url": "media/a98c4d65-02cc-4152-88f9-5c360e1d30e2-3a2ac8e6ff47.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 145,
+      "card_name": "Monkey.D.Luffy",
+      "card_edition": "OP18",
+      "tcg": "one_piece",
+      "card_type": "leader",
+      "units_sold": 1
     },
     {
       "print_model_id": 371,
@@ -1280,6 +1281,19 @@
       "card_id": 45,
       "card_name": "Monkey.D.Luffy",
       "card_edition": "ST10",
+      "tcg": "one_piece",
+      "card_type": "leader",
+      "units_sold": 1
+    },
+    {
+      "print_model_id": 327,
+      "model_name": "#02",
+      "image_url": "media/422a82e7-23cd-43a6-b6a1-02ed8c9cd929-84e64ca11596.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 149,
+      "card_name": "Monkey.D.Luffy",
+      "card_edition": "ST13",
       "tcg": "one_piece",
       "card_type": "leader",
       "units_sold": 1
@@ -1298,6 +1312,19 @@
       "units_sold": 0
     },
     {
+      "print_model_id": 210,
+      "model_name": "#02",
+      "image_url": "media/f92a731b-d1b0-415f-bd26-d2b5b763c9df-7112dc1211da.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 73,
+      "card_name": "Monkey.D.Luffy",
+      "card_edition": "OP17",
+      "tcg": "one_piece",
+      "card_type": "leader",
+      "units_sold": 6
+    },
+    {
       "print_model_id": 289,
       "model_name": "#02",
       "image_url": "media/3c123e77-08c5-4b93-b882-bd106b9e9497-96121a9fd9c5.jpg",
@@ -1311,14 +1338,14 @@
       "units_sold": 2
     },
     {
-      "print_model_id": 327,
-      "model_name": "#02",
-      "image_url": "media/422a82e7-23cd-43a6-b6a1-02ed8c9cd929-84e64ca11596.jpg",
+      "print_model_id": 294,
+      "model_name": "#03",
+      "image_url": "media/f66bec9d-e861-479a-bdb6-8cac994eed47-173133eb57d7.jpg",
       "photo_urls": [],
       "on_hand": 0,
-      "card_id": 149,
+      "card_id": 73,
       "card_name": "Monkey.D.Luffy",
-      "card_edition": "ST13",
+      "card_edition": "OP17",
       "tcg": "one_piece",
       "card_type": "leader",
       "units_sold": 1
@@ -1337,14 +1364,14 @@
       "units_sold": 0
     },
     {
-      "print_model_id": 294,
-      "model_name": "#03",
-      "image_url": "media/f66bec9d-e861-479a-bdb6-8cac994eed47-173133eb57d7.jpg",
+      "print_model_id": 118,
+      "model_name": "#04",
+      "image_url": "media/b626821e-fffe-4e63-aca4-b615c6638357-931b3d11cccb.jpg",
       "photo_urls": [],
       "on_hand": 0,
-      "card_id": 73,
+      "card_id": 44,
       "card_name": "Monkey.D.Luffy",
-      "card_edition": "OP17",
+      "card_edition": "OP16",
       "tcg": "one_piece",
       "card_type": "leader",
       "units_sold": 1
@@ -1358,19 +1385,6 @@
       "card_id": 73,
       "card_name": "Monkey.D.Luffy",
       "card_edition": "OP17",
-      "tcg": "one_piece",
-      "card_type": "leader",
-      "units_sold": 1
-    },
-    {
-      "print_model_id": 118,
-      "model_name": "#04",
-      "image_url": "media/b626821e-fffe-4e63-aca4-b615c6638357-931b3d11cccb.jpg",
-      "photo_urls": [],
-      "on_hand": 0,
-      "card_id": 44,
-      "card_name": "Monkey.D.Luffy",
-      "card_edition": "OP16",
       "tcg": "one_piece",
       "card_type": "leader",
       "units_sold": 1
@@ -1480,19 +1494,6 @@
       "units_sold": 2
     },
     {
-      "print_model_id": 14,
-      "model_name": "#01",
-      "image_url": "media/17653d10-edf3-483b-a3a1-81d6fec5dc15-7a80c57e6b72.jpg",
-      "photo_urls": [],
-      "on_hand": 0,
-      "card_id": 31,
-      "card_name": "Nami",
-      "card_edition": "OP11",
-      "tcg": "one_piece",
-      "card_type": "leader",
-      "units_sold": 0
-    },
-    {
       "print_model_id": 330,
       "model_name": "#01",
       "image_url": "media/7734beb1-ebca-4924-8bb5-30a006efe475-60da35dd0500.jpg",
@@ -1504,6 +1505,19 @@
       "tcg": "one_piece",
       "card_type": "leader",
       "units_sold": 1
+    },
+    {
+      "print_model_id": 14,
+      "model_name": "#01",
+      "image_url": "media/17653d10-edf3-483b-a3a1-81d6fec5dc15-7a80c57e6b72.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 31,
+      "card_name": "Nami",
+      "card_edition": "OP11",
+      "tcg": "one_piece",
+      "card_type": "leader",
+      "units_sold": 0
     },
     {
       "print_model_id": 55,
@@ -1701,6 +1715,19 @@
       "units_sold": 1
     },
     {
+      "print_model_id": 296,
+      "model_name": "#01",
+      "image_url": "media/07cc76b0-a539-4367-a737-3d4cdadb08c8-4bb337fed0af.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 58,
+      "card_name": "Portgas.D.Ace",
+      "card_edition": "OP13",
+      "tcg": "one_piece",
+      "card_type": "leader",
+      "units_sold": 0
+    },
+    {
       "print_model_id": 94,
       "model_name": "#01",
       "image_url": "media/c43b0b10-46d6-4c1b-8b9f-f4b156d6aa4f-7b3997756a55.jpg",
@@ -1714,9 +1741,9 @@
       "units_sold": 2
     },
     {
-      "print_model_id": 296,
-      "model_name": "#01",
-      "image_url": "media/07cc76b0-a539-4367-a737-3d4cdadb08c8-4bb337fed0af.jpg",
+      "print_model_id": 355,
+      "model_name": "#02",
+      "image_url": "media/ddfec359-6553-40a2-a500-bef636b94412-a73780ec66c9.jpg",
       "photo_urls": [],
       "on_hand": 0,
       "card_id": 58,
@@ -1740,17 +1767,17 @@
       "units_sold": 3
     },
     {
-      "print_model_id": 355,
-      "model_name": "#02",
-      "image_url": "media/ddfec359-6553-40a2-a500-bef636b94412-a73780ec66c9.jpg",
+      "print_model_id": 90,
+      "model_name": "#03",
+      "image_url": "media/2230c524-7a42-49e6-b2ec-2f6804b429c4-7b5c116abcb7.jpg",
       "photo_urls": [],
       "on_hand": 0,
-      "card_id": 58,
+      "card_id": 46,
       "card_name": "Portgas.D.Ace",
-      "card_edition": "OP13",
+      "card_edition": "OP16",
       "tcg": "one_piece",
       "card_type": "leader",
-      "units_sold": 0
+      "units_sold": 1
     },
     {
       "print_model_id": 98,
@@ -1766,14 +1793,14 @@
       "units_sold": 2
     },
     {
-      "print_model_id": 90,
-      "model_name": "#03",
-      "image_url": "media/2230c524-7a42-49e6-b2ec-2f6804b429c4-7b5c116abcb7.jpg",
+      "print_model_id": 171,
+      "model_name": "#04",
+      "image_url": "media/4dc20afd-c66b-4880-bf5b-361f0925de41-6ba820024746.jpg",
       "photo_urls": [],
       "on_hand": 0,
-      "card_id": 46,
+      "card_id": 58,
       "card_name": "Portgas.D.Ace",
-      "card_edition": "OP16",
+      "card_edition": "OP13",
       "tcg": "one_piece",
       "card_type": "leader",
       "units_sold": 1
@@ -1787,19 +1814,6 @@
       "card_id": 46,
       "card_name": "Portgas.D.Ace",
       "card_edition": "OP16",
-      "tcg": "one_piece",
-      "card_type": "leader",
-      "units_sold": 1
-    },
-    {
-      "print_model_id": 171,
-      "model_name": "#04",
-      "image_url": "media/4dc20afd-c66b-4880-bf5b-361f0925de41-6ba820024746.jpg",
-      "photo_urls": [],
-      "on_hand": 0,
-      "card_id": 58,
-      "card_name": "Portgas.D.Ace",
-      "card_edition": "OP13",
       "tcg": "one_piece",
       "card_type": "leader",
       "units_sold": 1
@@ -1974,19 +1988,6 @@
       "units_sold": 0
     },
     {
-      "print_model_id": 306,
-      "model_name": "#01",
-      "image_url": "media/9359566a-9e4b-482f-bfad-b3f24798ce3b-0c4e7144f138.jpg",
-      "photo_urls": [],
-      "on_hand": 0,
-      "card_id": 142,
-      "card_name": "Sabo",
-      "card_edition": "ST13",
-      "tcg": "one_piece",
-      "card_type": "leader",
-      "units_sold": 1
-    },
-    {
       "print_model_id": 82,
       "model_name": "#01",
       "image_url": "media/d637a55f-850c-418f-bb59-2ab25e4efdd5-f25e21ff7976.jpg",
@@ -1998,6 +1999,19 @@
       "tcg": "one_piece",
       "card_type": "leader",
       "units_sold": 2
+    },
+    {
+      "print_model_id": 306,
+      "model_name": "#01",
+      "image_url": "media/9359566a-9e4b-482f-bfad-b3f24798ce3b-0c4e7144f138.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 142,
+      "card_name": "Sabo",
+      "card_edition": "ST13",
+      "tcg": "one_piece",
+      "card_type": "leader",
+      "units_sold": 1
     },
     {
       "print_model_id": 83,
@@ -3096,6 +3110,19 @@
       "units_sold": 0
     },
     {
+      "print_model_id": 432,
+      "model_name": "#01",
+      "image_url": "media/1479e2b5-2029-4f07-99ba-50d8abd7f6dd-8e34d01dd417.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 181,
+      "card_name": "Patas Leves, Voz da Imperatriz",
+      "card_edition": null,
+      "tcg": "magic",
+      "card_type": "commander",
+      "units_sold": 1
+    },
+    {
       "print_model_id": 349,
       "model_name": "#01",
       "image_url": "media/0bf7e524-04b4-45c8-a93e-5ed621712da0-882056bb72a0.jpg",
@@ -3213,6 +3240,32 @@
       "units_sold": 1
     },
     {
+      "print_model_id": 430,
+      "model_name": "#01",
+      "image_url": "media/0399cd2a-9652-46e4-8ae9-2c11bdba0556-e18f4047a15d.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 179,
+      "card_name": "Teklovossen, Esteemed Magnate",
+      "card_edition": null,
+      "tcg": "flesh_and_blood",
+      "card_type": "hero",
+      "units_sold": 1
+    },
+    {
+      "print_model_id": 431,
+      "model_name": "#02",
+      "image_url": "media/9e9594b8-81a6-4619-9069-5243588db79d-a70c3dbc6f8c.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 180,
+      "card_name": "Teklovossen, the Mechropotent",
+      "card_edition": null,
+      "tcg": "flesh_and_blood",
+      "card_type": "hero",
+      "units_sold": 1
+    },
+    {
       "print_model_id": 344,
       "model_name": "#01",
       "image_url": "media/7500c976-9055-4950-9cb7-6f723075de45-0957fa41f2be.jpg",
@@ -3239,9 +3292,35 @@
       "units_sold": 1
     },
     {
+      "print_model_id": 436,
+      "model_name": "#01",
+      "image_url": "media/adfa8ec3-80a5-4564-b4fb-321c544f1d48-a904ca9aa373.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 184,
+      "card_name": "Diana",
+      "card_edition": null,
+      "tcg": "riftbound",
+      "card_type": "legend",
+      "units_sold": 1
+    },
+    {
       "print_model_id": 372,
       "model_name": "#01",
       "image_url": "media/a294a94c-1830-4495-be52-33ae01bafcf9-a396f6dd3f67.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 166,
+      "card_name": "Evelynn",
+      "card_edition": null,
+      "tcg": "riftbound",
+      "card_type": "legend",
+      "units_sold": 1
+    },
+    {
+      "print_model_id": 442,
+      "model_name": "#02",
+      "image_url": "media/a1b4ffe7-e8bf-4523-a6ad-5ccd87b9b485-4e1e5c83366e.jpg",
       "photo_urls": [],
       "on_hand": 0,
       "card_id": 166,
@@ -3289,6 +3368,19 @@
       "tcg": "riftbound",
       "card_type": "legend",
       "units_sold": 1
+    },
+    {
+      "print_model_id": 434,
+      "model_name": "#01",
+      "image_url": "media/a8b43786-c8f4-4d52-9c39-ae8a905098e2-94450ab0bc45.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 169,
+      "card_name": "Gold",
+      "card_edition": null,
+      "tcg": "riftbound",
+      "card_type": "riftbound_token",
+      "units_sold": 2
     },
     {
       "print_model_id": 373,
@@ -3340,7 +3432,7 @@
       "card_edition": null,
       "tcg": "riftbound",
       "card_type": "legend",
-      "units_sold": 0
+      "units_sold": 1
     },
     {
       "print_model_id": 376,
@@ -3382,6 +3474,19 @@
       "units_sold": 1
     },
     {
+      "print_model_id": 441,
+      "model_name": "#02",
+      "image_url": "media/1de561a5-5175-4d23-9588-7ba3c543e76b-81c8474aef58.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 152,
+      "card_name": "Kennen",
+      "card_edition": null,
+      "tcg": "riftbound",
+      "card_type": "legend",
+      "units_sold": 1
+    },
+    {
       "print_model_id": 343,
       "model_name": "#01",
       "image_url": "media/8b611c57-5ff4-4bc1-9b9a-523839d470f5-1ba26b92e190.jpg",
@@ -3408,6 +3513,19 @@
       "units_sold": 0
     },
     {
+      "print_model_id": 435,
+      "model_name": "#01",
+      "image_url": "media/4a5c2e3c-19e1-4f35-aae5-15f5166891a4-5b300ea291a6.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 183,
+      "card_name": "Mech",
+      "card_edition": null,
+      "tcg": "riftbound",
+      "card_type": "riftbound_token",
+      "units_sold": 3
+    },
+    {
       "print_model_id": 341,
       "model_name": "#01",
       "image_url": "media/4769da9b-0f37-4cb7-8f6c-58d092853563-c7b0cb883529.jpg",
@@ -3415,6 +3533,19 @@
       "on_hand": 0,
       "card_id": 154,
       "card_name": "Rek'sai",
+      "card_edition": null,
+      "tcg": "riftbound",
+      "card_type": "legend",
+      "units_sold": 1
+    },
+    {
+      "print_model_id": 433,
+      "model_name": "#01",
+      "image_url": "media/7be41c2f-5b09-487d-87a4-1b678861d9ad-b8fce6884051.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 182,
+      "card_name": "Rengar",
       "card_edition": null,
       "tcg": "riftbound",
       "card_type": "legend",
@@ -3451,6 +3582,19 @@
       "units_sold": 1
     },
     {
+      "print_model_id": 443,
+      "model_name": "#03",
+      "image_url": "media/3550c2bd-cee9-4325-8b75-dd06701e926f-569501785b04.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 157,
+      "card_name": "Riven",
+      "card_edition": null,
+      "tcg": "riftbound",
+      "card_type": "legend",
+      "units_sold": 1
+    },
+    {
       "print_model_id": 377,
       "model_name": "#01",
       "image_url": "media/e265e88d-0d3a-4abc-95b1-3cf5f0cbbea5-f860742bb8ed.jpg",
@@ -3471,6 +3615,19 @@
       "on_hand": 0,
       "card_id": 151,
       "card_name": "Sett",
+      "card_edition": null,
+      "tcg": "riftbound",
+      "card_type": "legend",
+      "units_sold": 1
+    },
+    {
+      "print_model_id": 440,
+      "model_name": "#01",
+      "image_url": "media/cf416bce-6053-402a-9c3a-d3f97139f099-e52b31028deb.jpg",
+      "photo_urls": [],
+      "on_hand": 0,
+      "card_id": 191,
+      "card_name": "Volibear",
       "card_edition": null,
       "tcg": "riftbound",
       "card_type": "legend",
